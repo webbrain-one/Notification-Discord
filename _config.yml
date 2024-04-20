@@ -8,5 +8,5 @@ plugins:
 - jekyll-remote-theme
 #theme: jekyll-theme-modernist
 
-gems:
-  - jekyll-mentions
+#gems:
+#  - jekyll-mentions
